@@ -20,3 +20,8 @@ Designed to be linked directly into AI coding agent workflows so generated UIs m
 ## Quick Start for AI Agents
 
 Point your coding agent to this repository and instruct it to read `AGENT_PROMPT.md`, `SPEC.md`, and `TOKENS.md` before writing or modifying UI code. Agents that parse JSON directly should pull exact values from `tokens.json` (dark is the default; `themes.light` covers Windows light theme), and the `examples/` wireframes show the rules applied to concrete layouts.
+
+To check contrast from a local tool, run `node scripts/check-contrast.mjs --json`.
+This prints one report with each color pair, its measured contrast, and whether
+it passes. A failed or missing pair returns exit code 1. For the rest of the
+build and checks, run `npm run validate` after installing the documented dependencies.
